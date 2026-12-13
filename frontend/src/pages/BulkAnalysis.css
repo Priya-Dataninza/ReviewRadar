@@ -1,0 +1,395 @@
+
+/* =====================================
+   BULK ANALYSIS - GREEN & BLACK THEME
+===================================== */
+
+.bulk-analysis-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 30px;
+  background: #080d0a;
+  color: #e5eee7;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+/* Header */
+
+.bulk-analysis-header {
+  margin-bottom: 28px;
+}
+
+.bulk-analysis-header h1 {
+  margin: 0 0 8px;
+  color: #f0f7f1;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.bulk-analysis-header p {
+  margin: 0;
+  color: #8fa397;
+  font-size: 14px;
+}
+
+/* Main cards */
+
+.bulk-input-card,
+.bulk-distribution-card,
+.bulk-table-card {
+  background: #111a14;
+  border: 1px solid #24392b;
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-sizing: border-box;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.2);
+}
+
+.bulk-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.bulk-card-header h2 {
+  color: #e5f2e8;
+  font-size: 18px;
+  font-weight: 650;
+  margin: 0;
+}
+
+/* Textarea */
+
+.bulk-review-textarea {
+  width: 100%;
+  min-height: 220px;
+  padding: 18px;
+  resize: vertical;
+  background: #090f0b;
+  border: 1px solid #2b4231;
+  border-radius: 10px;
+  color: #e0ece3;
+  font-size: 14px;
+  line-height: 1.7;
+  outline: none;
+  box-sizing: border-box;
+  font-family: inherit;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+.bulk-review-textarea:focus {
+  border-color: #36a45e;
+  box-shadow: 0 0 0 3px rgba(54, 164, 94, 0.13);
+}
+
+.bulk-review-textarea::placeholder {
+  color: #718477;
+}
+
+/* Input footer */
+
+.bulk-input-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.bulk-input-footer span {
+  color: #8fa397;
+  font-size: 13px;
+}
+
+/* Buttons */
+
+.bulk-analyze-btn,
+.bulk-clear-btn {
+  padding: 11px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.bulk-analyze-btn {
+  background: #25834a;
+  color: #ffffff;
+}
+
+.bulk-analyze-btn:hover {
+  background: #2fa45c;
+  transform: translateY(-1px);
+}
+
+.bulk-clear-btn {
+  background: #1c2b20;
+  color: #b8d4bf;
+  border: 1px solid #304b37;
+}
+
+.bulk-clear-btn:hover {
+  background: #263b2c;
+}
+
+.bulk-analyze-btn:disabled,
+.bulk-clear-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Summary cards */
+
+.bulk-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.bulk-summary-card {
+  padding: 22px;
+  background: #111a14;
+  border: 1px solid #24392b;
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+.bulk-summary-card p {
+  margin: 0 0 12px;
+  color: #91a597;
+  font-size: 13px;
+}
+
+.bulk-summary-card h3 {
+  margin: 0;
+  color: #eff8f0;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.bulk-summary-card.total {
+  border-left: 3px solid #6b9c78;
+}
+
+.bulk-summary-card.positive {
+  border-left: 3px solid #35b76a;
+}
+
+.bulk-summary-card.negative {
+  border-left: 3px solid #e16d6d;
+}
+
+.bulk-summary-card.neutral {
+  border-left: 3px solid #d6a34e;
+}
+
+/* Results heading */
+
+.bulk-results-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin: 30px 0 18px;
+}
+
+.bulk-results-heading h2 {
+  color: #e5f2e8;
+  font-size: 21px;
+  margin: 0;
+}
+
+/* Distribution */
+
+.bulk-distribution-item {
+  margin-bottom: 20px;
+}
+
+.bulk-distribution-label {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 9px;
+  color: #b9cbbd;
+  font-size: 13px;
+}
+
+.bulk-progress-track {
+  width: 100%;
+  height: 9px;
+  background: #243329;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.bulk-progress-fill {
+  height: 100%;
+  border-radius: 20px;
+  transition: width 0.4s ease;
+}
+
+.bulk-progress-fill.positive {
+  background: #35b76a;
+}
+
+.bulk-progress-fill.negative {
+  background: #e16d6d;
+}
+
+.bulk-progress-fill.neutral {
+  background: #d6a34e;
+}
+
+/* Individual review results */
+
+.bulk-result-item {
+  padding: 18px;
+  background: #0b120d;
+  border: 1px solid #263a2c;
+  border-radius: 10px;
+  margin-bottom: 14px;
+  box-sizing: border-box;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+.bulk-result-item:hover {
+  border-color: #39734b;
+  box-shadow: 0 3px 14px rgba(0, 0, 0, 0.2);
+}
+
+.bulk-result-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.bulk-result-top p {
+  margin: 0;
+  color: #718477;
+  font-size: 12px;
+}
+
+.bulk-result-review {
+  color: #d6e4d9;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0 0 14px;
+  overflow-wrap: anywhere;
+}
+
+/* Sentiment badges */
+
+.bulk-sentiment-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.bulk-sentiment-badge.positive {
+  background: #173d26;
+  color: #62d88a;
+}
+
+.bulk-sentiment-badge.negative {
+  background: #3d2020;
+  color: #ff8585;
+}
+
+.bulk-sentiment-badge.neutral {
+  background: #3c321c;
+  color: #e9bd65;
+}
+
+/* Confidence */
+
+.bulk-confidence {
+  color: #91a597;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+/* Error */
+
+.bulk-error {
+  padding: 13px 16px;
+  margin: 15px 0;
+  color: #ff9999;
+  background: #321b1b;
+  border: 1px solid #633333;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+/* Loading */
+
+.bulk-loading {
+  color: #61cb83;
+  text-align: center;
+  padding: 25px;
+  font-size: 14px;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .bulk-summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .bulk-analysis-page {
+    padding: 18px;
+  }
+
+  .bulk-analysis-header h1 {
+    font-size: 23px;
+  }
+
+  .bulk-input-card,
+  .bulk-distribution-card,
+  .bulk-table-card {
+    padding: 16px;
+  }
+
+  .bulk-summary-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .bulk-summary-card {
+    padding: 15px;
+  }
+
+  .bulk-summary-card h3 {
+    font-size: 24px;
+  }
+
+  .bulk-input-footer {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .bulk-analyze-btn,
+  .bulk-clear-btn {
+    width: 100%;
+  }
+
+  .bulk-results-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
