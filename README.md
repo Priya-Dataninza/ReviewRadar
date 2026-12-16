@@ -1,4 +1,4 @@
-"# ReviewRadar Backend
+# ReviewRadar Backend
 
 The ReviewRadar backend is a FastAPI sentiment-analysis service with SQLite persistence.
 
